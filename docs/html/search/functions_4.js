@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['generatesummary_0',['generateSummary',['../class_report_service.html#afa4046cdc340b32dd7337208c9599782',1,'ReportService']]],
+  ['generatesummaryreport_1',['generateSummaryReport',['../class_task_management_system.html#aa71410376a63b8278cb1ee8f34a25767',1,'TaskManagementSystem']]],
+  ['getallentries_2',['getAllEntries',['../class_activity_log.html#ac5deaa77cfc4e3795d01fa7697ed4d20',1,'ActivityLog']]],
+  ['getallprojects_3',['getAllProjects',['../class_project_manager.html#a8d369249ad3d40b77c9acf2f96ae8094',1,'ProjectManager']]],
+  ['getallusers_4',['getAllUsers',['../class_user_manager.html#a839c2f9fd37a81ba42ac12a0e6fe689d',1,'UserManager']]],
+  ['getassigneeuserid_5',['getAssigneeUserId',['../class_task.html#a83e13354b6871c6d62888ff32250c4de',1,'Task']]],
+  ['getdescription_6',['getDescription',['../class_project.html#a8ff86f0b12fe13de3f6d2a64f49137e6',1,'Project::getDescription()'],['../class_task.html#aee181400e7ff5f25762ba7140d33f941',1,'Task::getDescription() const']]],
+  ['getduedate_7',['getDueDate',['../class_task.html#ac2e9a3c6502477c607451676667061b1',1,'Task']]],
+  ['getemail_8',['getEmail',['../class_user.html#a230e84b6c76c0e8483ce3c0b36292297',1,'User']]],
+  ['getentriesfortask_9',['getEntriesForTask',['../class_activity_log.html#a2d057ae4d56d1228a6ab93cbe40fc94a',1,'ActivityLog']]],
+  ['getid_10',['getId',['../class_activity_log_entry.html#a5f1e0151548f8f5993164bec6c68f22c',1,'ActivityLogEntry::getId()'],['../class_project.html#ab3910b000e56e1bda2c64ccca3f83b78',1,'Project::getId()'],['../class_task.html#abf76ea8bb7d99718c0ae0d231fd4dc52',1,'Task::getId()'],['../class_user.html#a010077fcd52d32fd3b4e1171f748a86a',1,'User::getId()']]],
+  ['getmessage_11',['getMessage',['../class_activity_log_entry.html#ae9146eeb5be432dceb7a6cb932133450',1,'ActivityLogEntry']]],
+  ['getname_12',['getName',['../class_project.html#ae92fa0dad46890d2df90bda9cba8835e',1,'Project::getName()'],['../class_user.html#ae332af7a6fbb36879fa401b1b98e5027',1,'User::getName()']]],
+  ['getoverduetasks_13',['getOverdueTasks',['../class_summary_report.html#af401f5ecc85abc71c7ed42b8a1b787fe',1,'SummaryReport']]],
+  ['getpriority_14',['getPriority',['../class_task.html#a344724d47306f02bf7b8fb72428ea5fb',1,'Task']]],
+  ['getprojectid_15',['getProjectId',['../class_activity_log_entry.html#af05a5b3f9a827f5002b5599ee446e3ae',1,'ActivityLogEntry']]],
+  ['getstatus_16',['getStatus',['../class_task.html#a001751ecb4ebcaea0ae6b50ee2948267',1,'Task']]],
+  ['gettaskid_17',['getTaskId',['../class_activity_log_entry.html#a2955dfa4a2619e2154c12aa6f60ff6e8',1,'ActivityLogEntry']]],
+  ['gettasksbystatus_18',['getTasksByStatus',['../class_summary_report.html#ad417bbfc46bdd6160b2183e595e0ed15',1,'SummaryReport']]],
+  ['gettasksbyuser_19',['getTasksByUser',['../class_summary_report.html#a80f21db7e9bbb817a77ac95e9769f837',1,'SummaryReport']]],
+  ['gettimestamp_20',['getTimestamp',['../class_activity_log_entry.html#a3a2da41943a9483754f696b6b331f638',1,'ActivityLogEntry']]],
+  ['gettitle_21',['getTitle',['../class_task.html#a1e2634a6711262254ba051e47336d6a4',1,'Task']]],
+  ['gettotalprojects_22',['getTotalProjects',['../class_summary_report.html#a800ddd2d9a20a4e253c9d8e95ddba7f3',1,'SummaryReport']]],
+  ['gettotaltasks_23',['getTotalTasks',['../class_summary_report.html#a4041a5f813684eeab51cff1cb472f511',1,'SummaryReport']]]
+];
